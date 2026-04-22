@@ -1,0 +1,26 @@
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local data and spreadsheets
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.ods
+*.csv
+
+# Generated outputs and temporary files
+resultado*
+*.log
